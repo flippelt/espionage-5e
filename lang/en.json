@@ -71,6 +71,7 @@
       }
     },
     "Property": {
+      "ZeroDay": "Zero-day",
       "ArmorPiercing": "Armor Piercing",
       "AntiAir": "Anti-Air",
       "Blast": "Blast",
@@ -148,7 +149,9 @@
       "SaveAdvantageToxins": "Save Advantage vs. Poison and Toxins",
       "SaveAdvantageToxinsHint": "Advantage on saving throws asked for by an activity that applies the poisoned condition, deals toxic damage, or comes from a poison.",
       "SaveAdvantageFrightened": "Save Advantage vs. Frightened",
-      "SaveAdvantageFrightenedHint": "Advantage on saving throws asked for by an activity that applies the frightened condition."
+      "SaveAdvantageFrightenedHint": "Advantage on saving throws asked for by an activity that applies the frightened condition.",
+      "HackingZeroDay": "Zero-day Vulnerability",
+      "HackingZeroDayHint": "Coding damage from your programs is doubled against operating systems, as if they were vulnerable to it."
     },
     "Rest": {
       "Label": "Mission Rest",
