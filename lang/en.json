@@ -157,7 +157,9 @@
       "CriticalImmunity": "Critical Hits Become Normal Hits",
       "CriticalImmunityHint": "A critical hit against you becomes a normal hit: its damage is rolled without critical dice when every targeted token has this.",
       "StealthAdvantageStill": "Stealth Advantage While Still",
-      "StealthAdvantageStillHint": "Advantage on Dexterity (Stealth) checks in combat while your token hasn't moved this turn."
+      "StealthAdvantageStillHint": "Advantage on Dexterity (Stealth) checks in combat while your token hasn't moved this turn.",
+      "HeatSeeking": "Heat-Seeking Missiles",
+      "HeatSeekingHint": "Ranged attacks with missile and rocket launchers against Large or bigger targets roll with advantage (switch to Normal if the target has no heat source)."
     },
     "Rest": {
       "Label": "Mission Rest",

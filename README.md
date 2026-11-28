@@ -27,6 +27,7 @@ Modern espionage rules for the [dnd5e](https://github.com/foundryvtt/dnd5e) syst
 | Mission restock | Items flagged `flags.espionage-5e.missionRestock` (a number) have their quantity restored to it by the Mission Rest — e.g. the 3 clips issued with class weapons. |
 | Situational defenses | Character flags: `flags.dnd5e.rangedAttackACBonus` (AC bonus against ranged weapon attacks, applied to the AC stored on the attack card), `criticalImmunity` (critical hits against you are rolled as normal hits when every target has it), `stealthAdvantageStill` (Stealth advantage in combat while the token hasn't moved this turn, from Foundry's token movement history). |
 | Gadget calibers | A gadget flagged `flags.espionage-5e.baseCaliber` scales when its Caliber (item rarity) is raised above the printed one: dnd5e's item scaling is set to the calibers above (scaled damage dice; `@scaling.increase` in DCs, areas, durations and uses), and effects flagged `caliberValues` get the value for the new caliber. |
+| Heat-seeking missiles | Character flag `flags.dnd5e.heatSeeking` (set while the Heat-Seeking Missile gadget is equipped): ranged attacks with missile/rocket launchers against targets that are all Large or bigger open with advantage (switch to Normal when the target has no heat source). |
 | NPC difficulty | The challenge rating is shown as **Difficulty** (comparable to an agent's level) and grants XP from the Experience Points by Difficulty Rating table (difficulty 1 = 50 XP … 30 = 38,750 XP) instead of 5e's CR values. |
 
 ## Install
