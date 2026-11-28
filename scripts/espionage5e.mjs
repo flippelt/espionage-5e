@@ -18,6 +18,7 @@ import { configureHackingAttack } from "./rules/hacking-attack.mjs";
 import { configureSaveAdvantage } from "./rules/save-advantage.mjs";
 import { configureZeroDay } from "./rules/zero-day.mjs";
 import { configureSituationalDefenses } from "./rules/situational-defenses.mjs";
+import { configureGadgetCalibers } from "./rules/gadget-caliber.mjs";
 import { registerSettings, enforceLegacyRules } from "./settings.mjs";
 
 Hooks.once("init", () => {
@@ -37,6 +38,7 @@ Hooks.once("init", () => {
   configureSaveAdvantage();
   configureZeroDay();
   configureSituationalDefenses();
+  configureGadgetCalibers();
   console.log(`${MODULE_ID} | dnd5e configured for modern espionage`);
 });
 
