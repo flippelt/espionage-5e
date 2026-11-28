@@ -151,7 +151,13 @@
       "SaveAdvantageFrightened": "Save Advantage vs. Frightened",
       "SaveAdvantageFrightenedHint": "Advantage on saving throws asked for by an activity that applies the frightened condition.",
       "HackingZeroDay": "Zero-day Vulnerability",
-      "HackingZeroDayHint": "Coding damage from your programs is doubled against operating systems, as if they were vulnerable to it."
+      "HackingZeroDayHint": "Coding damage from your programs is doubled against operating systems, as if they were vulnerable to it.",
+      "RangedAttackACBonus": "AC Bonus vs. Ranged Weapon Attacks",
+      "RangedAttackACBonusHint": "Added to your Armor Class against ranged weapon attacks (firearms, including NPC guns, and thrown weapons), on the attack card that decides hit or miss.",
+      "CriticalImmunity": "Critical Hits Become Normal Hits",
+      "CriticalImmunityHint": "A critical hit against you becomes a normal hit: its damage is rolled without critical dice when every targeted token has this.",
+      "StealthAdvantageStill": "Stealth Advantage While Still",
+      "StealthAdvantageStillHint": "Advantage on Dexterity (Stealth) checks in combat while your token hasn't moved this turn."
     },
     "Rest": {
       "Label": "Mission Rest",

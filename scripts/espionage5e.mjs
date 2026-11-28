@@ -17,6 +17,7 @@ import { configureDifficulty } from "./rules/difficulty.mjs";
 import { configureHackingAttack } from "./rules/hacking-attack.mjs";
 import { configureSaveAdvantage } from "./rules/save-advantage.mjs";
 import { configureZeroDay } from "./rules/zero-day.mjs";
+import { configureSituationalDefenses } from "./rules/situational-defenses.mjs";
 import { registerSettings, enforceLegacyRules } from "./settings.mjs";
 
 Hooks.once("init", () => {
@@ -35,6 +36,7 @@ Hooks.once("init", () => {
   configureHackingAttack();
   configureSaveAdvantage();
   configureZeroDay();
+  configureSituationalDefenses();
   console.log(`${MODULE_ID} | dnd5e configured for modern espionage`);
 });
 
