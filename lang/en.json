@@ -142,7 +142,13 @@
       "RangedCritDice": "Ranged Critical Damage Dice",
       "RangedCritDiceHint": "Extra weapon damage dice rolled on a critical hit with a ranged weapon attack. Accepts a number or a roll-data formula, such as @scale.sharpshooter.headshot.",
       "HackingAttackDice": "Hacking Attack d6s",
-      "HackingAttackDiceHint": "Number of d6 that replace the hacking Attack action's 1d4 coding damage (e.g. 1 = 1d6, 2 = 2d6). Effects should use the Upgrade mode so the best feature wins."
+      "HackingAttackDiceHint": "Number of d6 that replace the hacking Attack action's 1d4 coding damage (e.g. 1 = 1d6, 2 = 2d6). Effects should use the Upgrade mode so the best feature wins.",
+      "SaveAdvantagePoisoned": "Save Advantage vs. Poisoned",
+      "SaveAdvantagePoisonedHint": "Advantage on saving throws asked for by an activity that applies the poisoned condition.",
+      "SaveAdvantageToxins": "Save Advantage vs. Poison and Toxins",
+      "SaveAdvantageToxinsHint": "Advantage on saving throws asked for by an activity that applies the poisoned condition, deals toxic damage, or comes from a poison.",
+      "SaveAdvantageFrightened": "Save Advantage vs. Frightened",
+      "SaveAdvantageFrightenedHint": "Advantage on saving throws asked for by an activity that applies the frightened condition."
     },
     "Rest": {
       "Label": "Mission Rest",
