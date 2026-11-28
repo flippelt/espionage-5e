@@ -14,6 +14,7 @@ import { configureWorld } from "./config/world.mjs";
 import { configureCritical } from "./rules/critical.mjs";
 import { configureMissionRest } from "./rules/mission-rest.mjs";
 import { configureDifficulty } from "./rules/difficulty.mjs";
+import { configureHackingAttack } from "./rules/hacking-attack.mjs";
 import { registerSettings, enforceLegacyRules } from "./settings.mjs";
 
 Hooks.once("init", () => {
@@ -29,6 +30,7 @@ Hooks.once("init", () => {
   configureCritical();
   configureMissionRest();
   configureDifficulty();
+  configureHackingAttack();
   console.log(`${MODULE_ID} | dnd5e configured for modern espionage`);
 });
 

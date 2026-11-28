@@ -140,7 +140,9 @@
       "RangedCritThreshold": "Ranged Critical Hit Threshold",
       "RangedCritThresholdHint": "The lowest d20 roll that scores a critical hit with a ranged weapon attack (including thrown attacks).",
       "RangedCritDice": "Ranged Critical Damage Dice",
-      "RangedCritDiceHint": "Extra weapon damage dice rolled on a critical hit with a ranged weapon attack. Accepts a number or a roll-data formula, such as @scale.sharpshooter.headshot."
+      "RangedCritDiceHint": "Extra weapon damage dice rolled on a critical hit with a ranged weapon attack. Accepts a number or a roll-data formula, such as @scale.sharpshooter.headshot.",
+      "HackingAttackDice": "Hacking Attack d6s",
+      "HackingAttackDiceHint": "Number of d6 that replace the hacking Attack action's 1d4 coding damage (e.g. 1 = 1d6, 2 = 2d6). Effects should use the Upgrade mode so the best feature wins."
     },
     "Rest": {
       "Label": "Mission Rest",
