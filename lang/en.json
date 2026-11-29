@@ -168,6 +168,15 @@
         "Label": "Per Mission",
         "Abbreviation": "Mission"
       }
+    },
+    "Firewall": {
+      "Card": "Firewalls triggered by {hacker} ({program})",
+      "Speaker": "Firewalls",
+      "Device": "On {device}:",
+      "Caliber": "caliber {caliber}",
+      "Advantage": "with advantage (a rogue firewall is installed)",
+      "Damage": "on a failed save, {damage} to the hacker's device",
+      "SlotsFull": "{device} is running {running} programs but has only {slots} executable slots."
     }
   },
   "DND5E": {

@@ -20,6 +20,7 @@ import { configureZeroDay } from "./rules/zero-day.mjs";
 import { configureSituationalDefenses } from "./rules/situational-defenses.mjs";
 import { configureGadgetCalibers } from "./rules/gadget-caliber.mjs";
 import { configureHeatSeeking } from "./rules/heat-seeking.mjs";
+import { configureFirewalls } from "./rules/firewalls.mjs";
 import { registerSettings, enforceLegacyRules } from "./settings.mjs";
 
 Hooks.once("init", () => {
@@ -41,6 +42,7 @@ Hooks.once("init", () => {
   configureSituationalDefenses();
   configureGadgetCalibers();
   configureHeatSeeking();
+  configureFirewalls();
   console.log(`${MODULE_ID} | dnd5e configured for modern espionage`);
 });
 
