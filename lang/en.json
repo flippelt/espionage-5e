@@ -177,6 +177,14 @@
       "Advantage": "with advantage (a rogue firewall is installed)",
       "Damage": "on a failed save, {damage} to the hacker's device",
       "SlotsFull": "{device} is running {running} programs but has only {slots} executable slots."
+    },
+    "Connection": {
+      "Wired": "Wired Connection",
+      "Online": "Online",
+      "NoWireless": "No Wireless",
+      "Speaker": "Connection",
+      "Unreachable": "No connection to {devices}: wireless reaches {range} feet. Mark the device's token Wired Connection or Online (token HUD) if a cable or the internet connects it.",
+      "Lost": "{hacker} lost the wireless connection to {devices} (more than {range} feet away): an action in progress fails, and persistent hacking tools on it stop."
     }
   },
   "DND5E": {
