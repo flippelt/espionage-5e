@@ -169,6 +169,41 @@
         "Abbreviation": "Mission"
       }
     },
+    "Terminal": {
+      "Export": "Export to Terminal",
+      "Title": "Export {device} to the terminal",
+      "Journal": "Journal",
+      "NoJournal": "— no journal (empty terminal) —",
+      "Theme": "Terminal skin",
+      "Password": "Login password",
+      "PasswordHint": "A password firewall is running: the terminal asks for this password at boot. Leave it empty for no login.",
+      "Files": "Files",
+      "FilesHint": "Each text page of the journal becomes a file. Checked pages are locked: hackers crack them with the Bypass action (device caliber and Bypass DC) after the save against the firewall that reacts to it.",
+      "NoPages": "No text pages in this journal.",
+      "CopyLink": "Copy link",
+      "Download": "Download JSON",
+      "Copied": "Terminal link for {device} copied ({files} files). Paste it in a browser, or share it with the players.",
+      "LongLink": "This link is very long; if a browser refuses it, download the JSON and open it in the scenario forge instead.",
+      "Summary": {
+        "Caliber": "Caliber {caliber}",
+        "Bypass": "Bypass DC {dc}",
+        "NoBypass": "no Bypass DC data (locked files crack without a roll)",
+        "Firewall": "firewall {name} (save DC {dc})",
+        "FirewallTrace": "firewall {name} (save DC {dc}, a failed save is traced)",
+        "Login": "password login"
+      },
+      "Label": {
+        "Crack": "Intelligence check — Bypass (hacking action)",
+        "Check": "Intelligence (Infotech) — detect firewall",
+        "Save": "Intelligence saving throw"
+      },
+      "Settings": {
+        "Url": {
+          "Name": "Terminal URL",
+          "Hint": "Where exported device links open (Immersive Terminal for RPGs, or your own copy of it)."
+        }
+      }
+    },
     "Firewall": {
       "Card": "Firewalls triggered by {hacker} ({program})",
       "Speaker": "Firewalls",

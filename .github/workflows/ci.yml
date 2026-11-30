@@ -33,6 +33,9 @@ jobs:
       - name: Syntax-check module scripts
         run: for f in $(find scripts -name '*.mjs'); do node --check "$f"; done
 
+      - name: Unit tests
+        run: npm test
+
       - name: Validate lang JSON
         run: for f in lang/*.json; do node -e "JSON.parse(require('fs').readFileSync('$f','utf8'))"; done
 
