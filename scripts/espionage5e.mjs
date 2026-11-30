@@ -22,6 +22,7 @@ import { configureGadgetCalibers } from "./rules/gadget-caliber.mjs";
 import { configureHeatSeeking } from "./rules/heat-seeking.mjs";
 import { configureFirewalls } from "./rules/firewalls.mjs";
 import { configureConnections } from "./rules/connection.mjs";
+import { configureTerminalExport } from "./terminal/export.mjs";
 import { registerSettings, enforceLegacyRules } from "./settings.mjs";
 
 Hooks.once("init", () => {
@@ -45,6 +46,7 @@ Hooks.once("init", () => {
   configureHeatSeeking();
   configureFirewalls();
   configureConnections();
+  configureTerminalExport();
   console.log(`${MODULE_ID} | dnd5e configured for modern espionage`);
 });
 
